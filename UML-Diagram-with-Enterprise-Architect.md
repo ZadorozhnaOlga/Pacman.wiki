@@ -1,0 +1,1 @@
+![](http://i068.radikal.ru/1504/48/67334d999bbc.jpg)
