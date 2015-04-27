@@ -1,1 +1,0 @@
-![UML Diagram]([URL=http://www.radikal.ru][IMG]http://s018.radikal.ru/i507/1504/95/166df7f25b99.jpg[/IMG][/URL])
